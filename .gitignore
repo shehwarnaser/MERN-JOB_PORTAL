@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# macOS files
+.DS_Store
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
